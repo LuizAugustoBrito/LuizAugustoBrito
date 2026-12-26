@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá, eu sou o Luiz Augusto 👋
 
-<!--
-**LuizAugustoBrito/LuizAugustoBrito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UFPB, com experiência em desenvolvimento web e de aplicativos.
 
-Here are some ideas to get you started:
+### Tecnologias que mais uso
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Flutter, Dart, TypeScript, HTML, CSS, Supabase e PostgreSQL](https://skillicons.dev/icons?i=flutter,dart,ts,html,css,supabase,postgres)
+
+### Projetos
+
+- **[Site do LATEQ](https://lateq.ci.ufpb.br)**: site do Laboratório de Tecnologias Quânticas da UFPB, feito em equipe com React, TypeScript e CSS
+- **EQO-60+ Digital**: aplicativo de um projeto de pesquisa da UFPB, com Supabase
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/luiz-augusto-brito-de-albuquerque/)
